@@ -13,6 +13,8 @@
 
 <!--private-->
 
+- [[Serious Homepage\|Serious Homepage]]
+
 ## Worldbuilding Notes
 
 - [[Worldbuilding Notes/Climate Shortcuts\|Climate Shortcuts]]

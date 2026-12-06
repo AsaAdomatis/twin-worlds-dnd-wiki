@@ -21,8 +21,8 @@ These organizations in Shoe have sway over local life and politics and are likel
 
 The faithful of the [[Old Hope\|Old Hope]] pantheon believe the [[Umm/Lore/Deities/Deities\|Mights]] still have a powerful presence in the city, and abide by the paths laid out by the [[Umm/Lore/Deities/Deities\|Mights]]
 
-- [[Umm/Lore/Organizations/House of Hurricanes\|Seamanite Assembly]]: An denomination of the [[Old Hope\|Old Hope]], the Assembly has heavy influence over the citizens of the city, a say in river and sea trade, and a decisive opinion on [[Scrollish Magic\|Scrollish Magic]].
-- [[Umm/Lore/Organizations/Herd of the Horse Lord\|Herd of the Horse Lord]]: While the intersection of the Herd and the [[Old Hope\|Old Hope]] is complicated, they still fall into a similar category of influence. Few Autarunians live in the city, but the [[Umm/Lore/Organizations/Autarunian Concilliary\|Autarunian Concilliary]] is pushing its influence and legitimacy for the people.
+- [[Umm/Lore/Organizations/Religion/House of Hurricanes\|Seamanite Assembly]]: An denomination of the [[Old Hope\|Old Hope]], the Assembly has heavy influence over the citizens of the city, a say in river and sea trade, and a decisive opinion on [[Scrollish Magic\|Scrollish Magic]].
+- [[Umm/Lore/Organizations/Religion/Herd of the Horse Lord\|Herd of the Horse Lord]]: While the intersection of the Herd and the [[Old Hope\|Old Hope]] is complicated, they still fall into a similar category of influence. Few Autarunians live in the city, but the [[Umm/Lore/Organizations/Autarunian Concilliary\|Autarunian Concilliary]] is pushing its influence and legitimacy for the people.
 - **Scrollish Magic Take — *Against*:** The faithful believe that [[Scrollish Magic\|Scrollish Magic]] undermines the truth of the [[Umm/Lore/Deities/Deities\|Mights]] and is an afront to the true wielder of magic, the clerics of the Faithful.
 
 #### Gangs of Shoe

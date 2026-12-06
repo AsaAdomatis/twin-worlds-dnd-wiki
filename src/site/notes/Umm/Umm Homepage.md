@@ -42,20 +42,20 @@ The difference between the minor, meager, Wrights, and Rushas are difficult to d
 
 #### The Mission of Merus
 
-[[Umm/Mission of Merus\|Mission of Merus]]: The newest of the three core faiths, the Mission of Merus follows in the path of [[Umm/Locations/Merus\|Merus]] who created the first ever spell books and littered them across the land to help secure crop yields in the dry grasslands and free themselves from the influence of the [[Umm/Cult of the Drowned\|Cult of the Drowned]].
+[[Umm/Lore/Organizations/Religion/Mission of Merus\|Mission of Merus]]: The newest of the three core faiths, the Mission of Merus follows in the path of [[Umm/Locations/Merus\|Merus]] who created the first ever spell books and littered them across the land to help secure crop yields in the dry grasslands and free themselves from the influence of the [[Umm/Lore/Organizations/Religion/Cult of the Drowned\|Cult of the Drowned]].
 #### The Old Hope
 
 [[Old Hope\|Old Hope]]: The Old Hope is an all encompassing faith representing those who worship the [[Mights\|Mights]], [[Moshas\|Moshas]], [[Champions\|Champions]], and [[Guardians\|Guardians]] from ancient history. Their worship is more traditional consisting of sermons, prayer, and mission trips. Common examples of the Old Hope include:
-- [[Umm/Lore/Organizations/Herd of the Horse Lord\|Herd of the Horse Lord]]: Followers of the greater cavalry conqueror, [[Umm/Character Creation/Species/Atalan Autarun\|Ya Autarun]] believing him to be one of the last great [[Champions\|Champions]] They hope to carry on his bloodline and inherit he famed combat skills and legendary sorcery. 
-- [[Umm/Church of Zerula\|Church of Zerula]]: The classic good guy chillers. There temples are hospitals and shelters.
-- [[Umm/Lore/Organizations/House of Hurricanes\|House of Hurricanes]]/[[Umm/Lore/Organizations/House of Hurricanes\|Seamanite Assembly]]: Appreciators of the sea and sailors alike. The worship [[Seamus\|Seamus]], the [[Moshas\|Mosha]] of the Open Ocean and [[Parcel, the Sky Whale\|Parcel, the Sky Whale]].
+- [[Umm/Lore/Organizations/Religion/Herd of the Horse Lord\|Herd of the Horse Lord]]: Followers of the greater cavalry conqueror, [[Umm/Character Creation/Species/Atalan Autarun\|Ya Autarun]] believing him to be one of the last great [[Champions\|Champions]] They hope to carry on his bloodline and inherit he famed combat skills and legendary sorcery. 
+- [[Umm/Lore/Organizations/Religion/Church of Zerula\|Church of Zerula]]: The classic good guy chillers. There temples are hospitals and shelters.
+- [[Umm/Lore/Organizations/Religion/House of Hurricanes\|House of Hurricanes]]/[[Umm/Lore/Organizations/Religion/House of Hurricanes\|Seamanite Assembly]]: Appreciators of the sea and sailors alike. The worship [[Seamus\|Seamus]], the [[Moshas\|Mosha]] of the Open Ocean and [[Parcel, the Sky Whale\|Parcel, the Sky Whale]].
 - [[Sanctuary of Golden Fields\|Sanctuary of Golden Fields]]: Kind farmers with well-kept hearths.
 - [[Home of the Three Rings\|Home of the Three Rings]]: 
 
 #### The Wan-Jer
 
-[[Wan-Jer\|Wan-Jer]]: The Wan-Jer are focused on nature, resourcefulness, independence and tradition. True Wan-Jer are nomadsic druids who tend to the land's tending flora, fauna, and natural resources. Others who can't commit to the lifestyle practice the traditions and rituals. Wan-Jers are spread across [[Umm/Locations/Pan the Grand Continent\|Pan]] but primarily focused in the West.
-- [[Second Sister Masrasa\|Second Sister Masrasa]]: A combination of [[Wan-Jer\|Wan-Jer]] beliefs of interconnectedness and an [[Old Hope\|Old Hope]] following of the ideals laid out by the Mother of [[Morcs\|Morcs]], the second sister.
+[[Umm/Lore/Organizations/Religion/Wan-Jer\|Wan-Jer]]: The Wan-Jer are focused on nature, resourcefulness, independence and tradition. True Wan-Jer are nomadsic druids who tend to the land's tending flora, fauna, and natural resources. Others who can't commit to the lifestyle practice the traditions and rituals. Wan-Jers are spread across [[Umm/Locations/Pan the Grand Continent\|Pan]] but primarily focused in the West.
+- [[Second Sister Masrasa\|Second Sister Masrasa]]: A combination of [[Umm/Lore/Organizations/Religion/Wan-Jer\|Wan-Jer]] beliefs of interconnectedness and an [[Old Hope\|Old Hope]] following of the ideals laid out by the Mother of [[Morcs\|Morcs]], the second sister.
 
 ## Peoples
 
@@ -67,10 +67,10 @@ Three magics are known to [[Ümm\|Ümm]], Mishan magic, Folk Magic, and [[Scroll
 
 ### Mishan Magic
 
-Mishan magic is Divine magic channeled by the devout. Once thought to be powerful and prolific in the [[Umm/Lore/The History of Umm#II. The Era of True Mights\|Era of True Mights]], few examples exist today. One is [[Halichoeres Bivittatus\|Halichoeres Bivittatus]], the Arch Bishop of the [[Umm/Lore/Organizations/House of Hurricanes\|Seamanite Assembly]] and [[Madam Thema\|Madam Thema]] of the [[Umm/Church of Zerula\|Church of Zerula]].
+Mishan magic is Divine magic channeled by the devout. Once thought to be powerful and prolific in the [[Umm/Lore/The History of Umm#II. The Era of True Mights\|Era of True Mights]], few examples exist today. One is [[Halichoeres Bivittatus\|Halichoeres Bivittatus]], the Arch Bishop of the [[Umm/Lore/Organizations/Religion/House of Hurricanes\|Seamanite Assembly]] and [[Madam Thema\|Madam Thema]] of the [[Umm/Lore/Organizations/Religion/Church of Zerula\|Church of Zerula]].
 ### Folk Magic
 
-[[Umm/Lore/Umm\|Ümm]]'s magic is primarily folk magic, all learned from the [[Wan-Jer\|Wan-Jer]]. Groups of people for example, can cast an hour long ritual to ensure the crop fields survive an incoming frost, or a single skilled elder might know the song for a sweeter coffee, and the children of the house, the dance to stoke the fire, but the magic is waning. As the true nomads of the [[Wan-Jer\|Wan-Jer]] disappear, and cultures shift, these spells weaken and become lost. For, these spells were never written down, only inherited through oral tradition. They were cast with specific materials and only ever as rituals. They were not easy to recreate.
+[[Umm/Lore/Umm\|Ümm]]'s magic is primarily folk magic, all learned from the [[Umm/Lore/Organizations/Religion/Wan-Jer\|Wan-Jer]]. Groups of people for example, can cast an hour long ritual to ensure the crop fields survive an incoming frost, or a single skilled elder might know the song for a sweeter coffee, and the children of the house, the dance to stoke the fire, but the magic is waning. As the true nomads of the [[Umm/Lore/Organizations/Religion/Wan-Jer\|Wan-Jer]] disappear, and cultures shift, these spells weaken and become lost. For, these spells were never written down, only inherited through oral tradition. They were cast with specific materials and only ever as rituals. They were not easy to recreate.
 
 ### Scrollish Magic
 
@@ -88,7 +88,7 @@ The world is generally low tech, with technology only as advanced as it was arou
 
 # Links
 
-- [[Umm/Calendar of Umm\|Calendar of Umm]]
+- [[Umm/Lore/Calendar of Umm\|Calendar of Umm]]
 
 ### Character Creation Options
 
@@ -97,3 +97,41 @@ The world is generally low tech, with technology only as advanced as it was arou
 - [[Homebrew Mechanics/Class & Subclasses/Class & Subclass Index\|Classes & Subclasses]]
 - [[Loot/Guns of Umm Archived\|Guns of Umm Archived]]
 - [[Umm/Locations/Umm Locations Index\|Umm Locations Index]]
+
+<!--secret-->
+## Inspiration
+
+### Adventure Time Analysis
+
+- Princess and Kingdom structure
+	- World divided into distinct themed kingdoms
+	- Theme is each race
+	- Each kingdom has a representative as a princess
+	- The world is largely peaceful
+- Aesthetics
+	- Insanely rare humans
+	- No strict races
+	- super variable
+- What to pull:
+	- Varied races
+	- People organization separated into distinct units
+	- People use simple cues to mark there origin
+		- For example: red scarf town
+	- Simple and blunt naming schemes
+### Studio Ghibli
+
+- Weird nature
+- Nature versus people
+	- integration
+- Spirits integrated into the world
+	- Spirit based magic
+
+### Jack Vance
+
+- Tricksters wizards
+
+### Quick Ideas
+
+- [[Umm/Umm Quick Ideas\|Umm Quick Ideas]]
+
+<!--endsecret-->

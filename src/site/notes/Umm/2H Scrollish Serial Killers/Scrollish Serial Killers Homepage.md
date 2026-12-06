@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/umm/2-h-scrollish-serial-killers/scrollish-serial-killers-homepage/","tags":["umm","umm-campaign-2","index"]}
+{"dg-publish":true,"permalink":"/umm/2-h-scrollish-serial-killers/scrollish-serial-killers-homepage/","tags":["#umm","#umm-campaign-2","#index"]}
 ---
 
 # Scrollish Serial Slaughters
@@ -18,6 +18,8 @@
 - "Regy" Deathsong: Alleyway sleeper, procurer of wet wheat
 - [[Patsy Puff\|Patsy Puff]]: Cat-less witness
 - [[Umm/Characters/Thomas Dugal Kane\|the Mutt]]: Governor-Mayor, [[Chomper\|Chomper]]'s Boss
+- [[Fabian Deathsong\|Fabian "Regy" Deathsong]]: Wet-wheat salesman, sleeping on the job
+- [[Borba Deathsong\|Borba Deathsong]]
 
 ## Quests & Threads
 
@@ -58,7 +60,7 @@ But the last books, gang members, and kids have run off.
 
 A couple questions remain?
 - Why did that kid have a gun? Where did he even get it?
-- Why was that girl wearing robes of the [[Umm/Lore/Organizations/House of Hurricanes\|Seamanite Assembly]]?
+- Why was that girl wearing robes of the [[Umm/Lore/Organizations/Religion/House of Hurricanes\|Seamanite Assembly]]?
 - The gang Jack's? But whose Jack and why does here care about getting these books?
 - Are you getting paid?
 - What's the deal with [[Chomper\|Chomper]]? Why didn't he do anything about the kids or the books?
@@ -111,7 +113,7 @@ The party ended up in said alley, discovering the sludge was melted human flesh.
 <!--endprivate-->
 **TL;DR:** In this session, the party, joined by [[Chomper\|Chomper]], visited [[Patsy Puff\|Patsy Puff]], the foreign affairs merchandise administrator who may have seen the Killer, an unnamed cultist, and "Regy" Deathsong.
 
-On First Yaday, Beo, 652 AS, the party awoke in [[Umm/Locations/Book's Books\|Book's Books]]. [[Players/Read Books\|Read Books]] searched for a book containing ancient maps but found nothing. The party left the store to find [[Arren Earthsea\|Arren Earthsea]], the [[Umm/Lore/Organizations/Herd of the Horse Lord\|Autarunian]] paladin, missing from protecting the shop. After pondering clues, the party set off to find [[Patsy Puff\|Patsy Puff]] and discover what she knew. But before they could do so, [[Chomper\|Chomper]] appeared. He soft launched the idea of him staying with them in the store, before saying that a cultist had been detained in the jail. The party decided to go there first. Dropping their stuff at the jail entrance, the part found the cultist pacing and mumbling in his cell "King Ao is coming. The King in Green is coming. Zefir will return..." [[Umm/Characters/Players/Cogsworth\|Cogsworth]] noticed the mumbling. The word Zefir reminded him of the word [[Za'esitor\|Za'esitor]], but he could not place it. After discussing with him for a time, he said something along the lines of meet the cult in [[Umm/Locations/Shoe\|Shoe]] "In the darkest night, in the dungeon and caverns that were here before the dust." He then handed [[Umm/Characters/Players/Cogsworth\|Cogsworth]] a small conch with a spell scroll tucked inside previously detected by [[Umm/Characters/Players/Shelter from the Downpour\|Shelter from the Downpour]].
+On First Yaday, Beo, 652 AS, the party awoke in [[Umm/Locations/Book's Books\|Book's Books]]. [[Players/Read Books\|Read Books]] searched for a book containing ancient maps but found nothing. The party left the store to find [[Arren Earthsea\|Arren Earthsea]], the [[Umm/Lore/Organizations/Religion/Herd of the Horse Lord\|Autarunian]] paladin, missing from protecting the shop. After pondering clues, the party set off to find [[Patsy Puff\|Patsy Puff]] and discover what she knew. But before they could do so, [[Chomper\|Chomper]] appeared. He soft launched the idea of him staying with them in the store, before saying that a cultist had been detained in the jail. The party decided to go there first. Dropping their stuff at the jail entrance, the part found the cultist pacing and mumbling in his cell "King Ao is coming. The King in Green is coming. Zefir will return..." [[Umm/Characters/Players/Cogsworth\|Cogsworth]] noticed the mumbling. The word Zefir reminded him of the word [[Za'esitor\|Za'esitor]], but he could not place it. After discussing with him for a time, he said something along the lines of meet the cult in [[Umm/Locations/Shoe\|Shoe]] "In the darkest night, in the dungeon and caverns that were here before the dust." He then handed [[Umm/Characters/Players/Cogsworth\|Cogsworth]] a small conch with a spell scroll tucked inside previously detected by [[Umm/Characters/Players/Shelter from the Downpour\|Shelter from the Downpour]].
 
 The party then went to check on "Regy" in his jail cell, erupting a series of hijinks leading to Regy in cuffs; his belongings now belong to [[Umm/Characters/Players/Shelter from the Downpour\|Shelly]]. After, the party headed to the nearby neighborhood of [[Hightower\|Hightower]], through its bustling streets noting the [[Eyegrapes\|Eyegrapes]] and [[Blimp Frogs\|Blimp Frogs]], before entering the inner tower and making their way to [[Patsy Puff\|Patsy Puff]]'s house. After knocking on the door, with STD, Chomper, and Regy (in cuffs) waiting outside, they entered Patsy's house. After talking with her, she revealed she didn't see anything but a smudge on a nearby building and felt a strange feeling like someone dropping a stinky egg — a sensation similar to the sleep-poad combo attempted by [[Umm/Characters/Players/Timbo\|Timbo]] and [[Umm/Characters/Players/Shelter from the Downpour\|STD]] earlier. About 20 minutes later she recalled a handsome, nice, shirtless man with green pants who looked like a [[Umm/Locations/Bibb\|Bibbian]] but talked like a [[Umm/Locations/Merusia\|Merusian]] and who tried talking to her about what she saw. In this talk, after a flick of the fellow's hands, she again experience a similar sensation as the sleep-PoaD combo. Wanting more information, the party searched her house and caught some of her "missing" cats; Timbo ate some soup. In frustration, [[Players/Read Books\|Read]] knocked old patsy out, and the party positioned a strong drink — one of many in her cabinets — next to her. Waking her and placing her glasses on her head, she thanked [[Umm/Characters/Players/Shelter from the Downpour\|STD]] for finding her cats, paid him 10 gold, and then after some more conversation with the party, revealed no more information.
 

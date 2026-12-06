@@ -2,12 +2,11 @@
 {"dg-publish":true,"permalink":"/broadlands/broadlands-homepage/","tags":["broadlands","index"]}
 ---
 
-# 🐲Welcome to the Broadlands! 📚
+# Welcome to Ol-Tanath, the Broadlands!
 
-> The Broadlands is a classic high fantasy setting built form more standard D&D setting with my own set of fun little twists.
+> The Broadlands is designed as a direct to D&D world. It's goal is to expound on classic D&D tropes. All that you expect should exists. That is, if its in a handbook, it should be in the Broadlands. However, the goal is to take these standard tropes to a further, and logical ends, and puzzling oddities.
 
-## 🗺 The Local Area
-Below is a map of the Broadlands color coded by general environment. Nothing on here that hasn't been visited is final.
+## The Local Area
 
 ![Broadlands.png](/img/user/Images/Broadlands.png)
 

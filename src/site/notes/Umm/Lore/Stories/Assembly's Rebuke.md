@@ -8,4 +8,4 @@
 > 
 > [[Umm/Characters/Brovgzar the Barely Blue\|Brovgzar]] is a TREASONOUS HERITICAL LIAR! Do not listen to him or our "so-called mayor," [[Umm/Characters/Thomas Dugal Kane\|Mutt]]. Salvation ONLY lies within the [[Old Hope\|Old Hope]]s! TRUEST WINDS! Truest winds...
 > 
-> - A transcribe speech in the [[Umm/Locations/Park of Shoe\|Park of Shoe]] by [[Amus Leadfoot\|Amus Leadfoot]], Bishop and Chief Communications Officer of the [[Umm/Lore/Organizations/House of Hurricanes\|Seamanite Assembly]].
+> - A transcribe speech in the [[Umm/Locations/Park of Shoe\|Park of Shoe]] by [[Amus Leadfoot\|Amus Leadfoot]], Bishop and Chief Communications Officer of the [[Umm/Lore/Organizations/Religion/House of Hurricanes\|Seamanite Assembly]].
