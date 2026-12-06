@@ -23,7 +23,7 @@ The [[Umm/Lore/Deities/Deities\|Deities of Ümm]] are also very different from s
 ### Moshas
 
 - [[Seamus\|Seamus]]
-- [[Luwom\|Luwom]]
+- [[Umm/Lore/Deities/Luwom\|Luwom]]
 - [[Aug\|Aug]]
 - [[Curio\|Curio]]
 - [[Ratio\|Ratio]]

@@ -98,7 +98,7 @@ The world is generally low tech, with technology only as advanced as it was arou
 - [[Loot/Guns of Umm Archived\|Guns of Umm Archived]]
 - [[Umm/Locations/Umm Locations Index\|Umm Locations Index]]
 
-<!--secret-->
+<!--private-->
 ## Inspiration
 
 ### Adventure Time Analysis
@@ -134,4 +134,4 @@ The world is generally low tech, with technology only as advanced as it was arou
 
 - [[Umm/Umm Quick Ideas\|Umm Quick Ideas]]
 
-<!--endsecret-->
+<!--endprivate-->
