@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/umm/umm-homepage/","tags":["umm","index"]}
+{"dg-publish":true,"permalink":"/umm/umm-homepage/","tags":["#umm","#index"]}
 ---
 
 # Welcome to the Land of Ümm!
